@@ -12,8 +12,8 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/1535085875363319890/puI8uwTP-Jk8Ee0W5rvJmGTK_nDjyghMAB6Qk-8kng9_mQG5qkFLbYvWI9TVPDp7pXyT",
-    "image": "https://pbs.twimg.com/media/EYjFqKFWoAMwJog.jpg", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1535090470324150312/ykpZRO3iuZFOSu0tcqOYpLxzml-6cj6Rc6kVPBz3ucWUs1n_oakUNR2POJkNL6wZOxGn",
+    "image": "https://www.pcworld.com/wp-content/uploads/2025/04/Windows-XP-Bliss-desktop-large.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
